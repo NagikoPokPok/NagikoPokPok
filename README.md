@@ -1,51 +1,32 @@
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=800&color=F78DA7&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B;Welcome+to+my+GitHub;Building+Cool+Stuff+%F0%9F%9A%80" />
+<img width="100%" src="./summer-sky.png" alt="Hi, I'm NagikoPokPok! Ao Sorakado under a bright summer sky." />
 
----
+<h3 align="center">☁️ DTU student · Mobile app developer · AI enthusiast</h3>
 
-<img align="right" height="200" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif"/>
-
-### 🌸 About Me
-
-- 🔭 I’m currently working on **Mobile Applications**
-- 🤖 Interested in **AI, Computer Vision**
-- 🌱 Currently studying at **DTU**
-- 💻 Learning **Backend, DevOps & AI systems**
-- ⚡ Fun fact: I debug more than I code
-
----
-
-### 🧠 Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,postgres,docker,git,linux,react,nodejs" />
+<p align="center">
+  I build mobile apps and explore how computers see and interpret images.<br>
+  Right now I'm learning about backend development, DevOps and AI systems.<br><br>
+  🦋 <i>I spend more time debugging than coding.</i>
 </p>
 
----
+<h2 align="center">🌤️ My toolkit</h2>
 
-### 📊 GitHub Stats
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,react,nodejs,postgres,docker,git,linux&theme=light" alt="Python, Java, React, Node.js, PostgreSQL, Docker, Git and Linux" />
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=NagikoPokPok&show_icons=true&theme=tokyonight)
+<h2 align="center">🌊 GitHub activity</h2>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NagikoPokPok&layout=compact&theme=tokyonight)
+<p align="center">
+  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=NagikoPokPok&show_icons=true&bg_color=eff9ff&title_color=1664bb&text_color=304370&icon_color=8661d1&border_color=bddfff" alt="GitHub stats" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NagikoPokPok&layout=compact&bg_color=f5f3ff&title_color=6446b5&text_color=304370&border_color=dcd5ff" alt="Most used languages" />
+</p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NagikoPokPok&background=EFF9FF&border=BDDFFF&ring=338BEE&fire=E55289&currStreakLabel=6446B5" alt="Contribution streak" />
+</p>
 
-### 🔥 GitHub Streak
+![Contribution snake](https://raw.githubusercontent.com/NagikoPokPok/NagikoPokPok/output/github-contribution-grid-snake.svg)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=NagikoPokPok&theme=tokyonight)
-
----
-
-### 🐍 Contribution Snake
-
-![Snake animation](https://github.com/NagikoPokPok/NagikoPokPok/blob/output/github-contribution-grid-snake.svg)
-
----
-
-### 👀 Visitor Count
-
-![Visitor Count](https://komarev.com/ghpvc/?username=NagikoPokPok&color=blueviolet)
-
----
-
-⭐ From [NagikoPokPok](https://github.com/NagikoPokPok)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NagikoPokPok&color=1677cf&style=flat-square" alt="Profile views" />
+</p>
