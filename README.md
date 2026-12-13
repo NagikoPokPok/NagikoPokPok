@@ -1,18 +1,5 @@
 <img width="100%" src="./summer-sky.png" alt="Hi, I'm NagikoPokPok! Ao Sorakado under a bright summer sky." />
-
-<h3 align="center">☁️ DTU student · Mobile app developer · AI enthusiast</h3>
-
-<p align="center">
-  I build mobile apps and explore how computers see and interpret images.<br>
-  Right now I'm learning about backend development, DevOps and AI systems.<br><br>
-  🦋 <i>I spend more time debugging than coding.</i>
-</p>
-
-<h2 align="center">🌤️ My toolkit</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,react,nodejs,postgres,docker,git,linux&theme=light" alt="Python, Java, React, Node.js, PostgreSQL, Docker, Git and Linux" />
-</p>
+<img width="100%" src="./sky-profile.svg" alt="DTU student building mobile apps and exploring computer vision. Learning backend development, DevOps and AI systems. Toolkit includes Python, Java, React, Node.js, PostgreSQL, Docker, Git and Linux." />
 
 <h2 align="center">🌊 GitHub activity</h2>
 

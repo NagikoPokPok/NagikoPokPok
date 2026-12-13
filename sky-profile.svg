@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#179af5"/><stop offset=".52" stop-color="#8cdeff"/><stop offset="1" stop-color="#e3dfff"/>
+    </linearGradient>
+    <g id="cloud">
+      <circle cx="0" cy="0" r="93"/><circle cx="88" cy="20" r="62"/>
+      <circle cx="145" cy="46" r="41"/><ellipse cx="90" cy="73" rx="161" ry="24"/>
+    </g>
+  </defs>
+  <rect width="900" height="420" fill="url(#sky)"/>
+  <g fill="white" opacity=".85">
+    <use href="#cloud" transform="translate(-12 106)"/>
+    <use href="#cloud" transform="translate(920 78) scale(-.88 .88)"/>
+    <use href="#cloud" transform="translate(25 326) scale(1.5)"/>
+    <use href="#cloud" transform="translate(870 310) scale(-1.6 1.6)"/>
+  </g>
+  <path fill="#fff" d="M0 358Q100 305 235 370T510 376T900 348V420H0Z"/>
+  <path fill="#e7f4ff" d="M0 378Q170 446 380 394T900 386V420H0Z"/>
+  <rect x="72" y="32" width="756" height="348" rx="32" fill="#fff" fill-opacity=".86" stroke="white" stroke-width="3"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#203b68" font-size="22">
+    <text x="450" y="86" font-size="26" fill="#075aa8" font-weight="700">DTU student · Mobile app developer · AI enthusiast</text>
+    <text x="450" y="132">I build mobile apps and explore computer vision.</text>
+    <text x="450" y="165">I'm learning backend development, DevOps and AI systems.</text>
+    <text x="450" y="208" fill="#7148a5" font-style="italic">I spend more time debugging than coding.</text>
+    <text x="450" y="259" font-weight="700" fill="#075aa8">✦  My toolkit  ✦</text>
+    <g transform="translate(204 288)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#cceaff"/><text y="8" font-size="20" font-weight="600">Python</text></g>
+    <g transform="translate(368 288)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#ffe0ef"/><text y="8" font-size="20" font-weight="600">Java</text></g>
+    <g transform="translate(532 288)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#d0f6f6"/><text y="8" font-size="20" font-weight="600">React</text></g>
+    <g transform="translate(696 288)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#e6deff"/><text y="8" font-size="20" font-weight="600">Node.js</text></g>
+    <g transform="translate(204 332)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#cceaff"/><text y="8" font-size="20" font-weight="600">PostgreSQL</text></g>
+    <g transform="translate(368 332)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#ffe0ef"/><text y="8" font-size="20" font-weight="600">Docker</text></g>
+    <g transform="translate(532 332)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#d0f6f6"/><text y="8" font-size="20" font-weight="600">Git</text></g>
+    <g transform="translate(696 332)"><rect x="-76" y="-18" width="152" height="38" rx="19" fill="#e6deff"/><text y="8" font-size="20" font-weight="600">Linux</text></g>
+  </g>
+</svg>
